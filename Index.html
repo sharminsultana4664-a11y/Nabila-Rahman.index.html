@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nabila's little world — gardening, music and nature.">
+<title>Nabila's Little World</title>
+<style>
+:root{
+  --red:#d94b5b; --lavender:#b9a5e8; --pink:#f5b6cf;
+  --sky:#a9d9f5; --orange:#f4a45d; --ink:#453b50;
+  --cream:#fffaf6; --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.6}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:#fffaf6eF;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px);border-bottom:1px solid #f1e5eb}
+.brand{font-size:1.35rem;font-weight:bold;color:var(--red);letter-spacing:.4px}
+nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-family:Arial,sans-serif;font-size:.9rem}
+nav a:hover{color:var(--red)}
+.hero{min-height:82vh;padding:85px 8%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;overflow:hidden;background:linear-gradient(125deg,#fff4f4 0%,#f4edff 45%,#eaf8ff 100%)}
+.eyebrow{font:700 .78rem Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--red)}
+h1{font-size:clamp(3rem,7vw,5.8rem);line-height:1.02;margin:15px 0;color:#5a4566}
+h1 span{color:var(--red);font-style:italic}
+.hero p{font-size:1.15rem;max-width:540px}
+.btn{display:inline-block;margin-top:18px;padding:12px 23px;border-radius:30px;background:var(--red);color:white;text-decoration:none;font:600 .9rem Arial,sans-serif;box-shadow:0 8px 20px #d94b5b33}
+.art{height:360px;position:relative;display:grid;place-items:center}
+.sun{width:230px;height:230px;border-radius:50%;background:linear-gradient(135deg,var(--orange),var(--pink));position:absolute;right:10%;top:8%;opacity:.9}
+.plant{font-size:150px;position:relative;z-index:1;filter:drop-shadow(0 15px 10px #5b456633);transform:rotate(-5deg)}
+.float{position:absolute;border-radius:22px;padding:12px 18px;background:#ffffffd9;box-shadow:0 10px 30px #55405b18;font: .9rem Arial,sans-serif}
+.f1{left:0;top:15%}.f2{right:0;bottom:14%}
+section{padding:75px 8%}
+.section-tag{font:700 .75rem Arial,sans-serif;letter-spacing:3px;color:var(--red);text-transform:uppercase}
+h2{font-size:2.5rem;margin:8px 0 25px;color:#5a4566}
+.about{background:white}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.note{background:linear-gradient(135deg,#fff0f5,#f2edff);padding:30px;border-radius:24px;border:1px solid #f2dce9}
+.note p{margin:0;font-size:1.08rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{padding:27px;border-radius:22px;background:white;box-shadow:0 10px 35px #604d6010;border:1px solid #f4e9ed;transition:transform .2s}
+.card:hover{transform:translateY(-5px)}
+.card .emoji{font-size:2.5rem}
+.card h3{margin:10px 0 6px;color:#624d70}
+.colors{background:linear-gradient(120deg,#fff5f1,#f4efff,#eef9ff);text-align:center}
+.swatches{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:30px 0}
+.swatch{width:95px}
+.dot{height:75px;border-radius:22px;box-shadow:0 7px 18px #453b5018}
+.swatch small{display:block;margin-top:8px;font: .8rem Arial,sans-serif}
+footer{text-align:center;padding:35px 20px;background:#5a4566;color:white}
+footer span{color:#ffc1d5}
+@media(max-width:760px){
+ nav{padding:15px 5%;} nav a{margin-left:10px;font-size:.78rem}
+ .hero{grid-template-columns:1fr;padding:65px 7%;text-align:center}
+ .hero p{margin-left:auto;margin-right:auto}
+ .art{height:260px}.sun{width:185px;height:185px;right:20%}.plant{font-size:115px}
+ .about-grid,.cards{grid-template-columns:1fr}
+ section{padding:58px 7%}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand">Nabila ✿</div>
+  <div><a href="#about">About</a><a href="#interests">My interests</a><a href="#colors">Colors</a></div>
+</nav>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">A little corner of happiness</div>
+    <h1>Hello, I'm <span>Nabila!</span></h1>
+    <p>Welcome to my little world — a place filled with growing plants, lovely melodies, colorful days and the beauty of nature.</p>
+    <a class="btn" href="#about">Explore my world ✿</a>
+  </div>
+  <div class="art" aria-label="Decorative plant illustration">
+    <div class="sun"></div><div class="plant">🪴</div>
+    <div class="float f1">🌷 Bloom with joy</div>
+    <div class="float f2">☁️ Dream a little</div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="about-grid">
+    <div>
+      <div class="section-tag">A little about me</div>
+      <h2>Nice to meet you!</h2>
+      <p>I'm Nabila, a student of Rajshahi Cantonment Public School and College. I enjoy discovering the little joys of everyday life and finding beauty in the world around me.</p>
+    </div>
+    <div class="note">
+      <p>“Like a garden, life becomes more beautiful when we give it care, patience and a little love.” 🌱</p>
+    </div>
+  </div>
+</section>
+
+<section id="interests">
+  <div class="section-tag">Things that make me happy</div>
+  <h2>My favorite things</h2>
+  <div class="cards">
+    <article class="card"><div class="emoji">🌱</div><h3>Gardening</h3><p>I love caring for plants and watching tiny new leaves grow. Every plant has its own little story.</p></article>
+    <article class="card"><div class="emoji">🎧</div><h3>Listening to music</h3><p>Music makes ordinary moments feel special and brings a little happiness to my day.</p></article>
+    <article class="card"><div class="emoji">🌿</div><h3>Nature</h3><p>Green trees, flowers, blue skies and fresh air — nature is one of my favorite sources of peace.</p></article>
+  </div>
+</section>
+
+<section class="colors" id="colors">
+  <div class="section-tag">My color palette</div>
+  <h2>Colors I adore</h2>
+  <p>A cheerful mix of soft shades and bright little pops of color.</p>
+  <div class="swatches">
+    <div class="swatch"><div class="dot" style="background:#d94b5b"></div><small>Red</small></div>
+    <div class="swatch"><div class="dot" style="background:#b9a5e8"></div><small>Lavender</small></div>
+    <div class="swatch"><div class="dot" style="background:#f5b6cf"></div><small>Pink</small></div>
+    <div class="swatch"><div class="dot" style="background:#a9d9f5"></div><small>Sky blue</small></div>
+    <div class="swatch"><div class="dot" style="background:#f4a45d"></div><small>Orange</small></div>
+  </div>
+</section>
+
+<footer>
+  Made with <span>♥</span> and a little bit of sunshine<br>
+  <small>© Nabila's Little World</small>
+</footer>
+</body>
+</html>
